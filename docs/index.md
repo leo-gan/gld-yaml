@@ -1,5 +1,7 @@
 # mojo-yaml
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-yaml is a [YAML 1.2](https://yaml.org/spec/1.2.2/) serializer written in
 [Mojo](https://www.modular.com/mojo). The runtime and the code generator are
 Mojo. They do not wrap libyaml or any other C, C++, or Rust YAML library.
